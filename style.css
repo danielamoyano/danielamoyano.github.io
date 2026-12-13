@@ -66,7 +66,7 @@ html, body {
   font-size: 48px;
   line-height: 1.1;
   margin-bottom: 1.25rem;
-  color: #111;
+  color:#555;
   letter-spacing: -0.5px;
 }
 
@@ -123,7 +123,7 @@ html, body {
 .sidebar-cta {
   font-size: 14px;
   font-weight: 400;
-  color: #111;
+  color: #555;
   margin-top: auto;
 }
 
@@ -301,7 +301,7 @@ html, body {
 }
 .dot-projects { background: #eac841; }
 .dot-teaching { background: #e94e32; }
-.dot-news     { background: #79b6f9; }
+.dot-artifacts { background: #79b6f9; }
 .dot-papers { background: #b791f2; }
 
 @media (max-width: 768px) {
@@ -345,8 +345,12 @@ html, body {
 .latest-news { margin-bottom: 1.5rem; }
 
 .latest-news-heading {
-  color: #111;
-  margin-bottom: 0.5rem;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 0.5 rem;
+  line-height: 2;
+  font-weight: 300;
+  
 }
 
 .latest-news ul {
@@ -363,7 +367,7 @@ html, body {
 .latest-news-when {
   display: block;
   font-style: italic;
-  color: #111;
+  color: #555;
   font-size: 0.85em;
 }
 
@@ -376,7 +380,7 @@ html, body {
 
 .latest-news-text a,
 .latest-news-toggle {
-  color: #111;
+  color: #555;
   text-decoration: underline;
   text-underline-offset: 2px;
 }

@@ -83,20 +83,6 @@ Data production and its absences: what gets measured and what doesn't. Historica
 <p>Session 4 — Visualization as Activism, Care, and Creativity
 Data visualization as political and social transformation practice. Questioning extractive and normative logics. Creativity as a strategy for imagining other ways of representing and communicating data.</p>`
   },
-
-  {
-    id: 5, cat: 'news',
-    label: 'chi-2026.jpg', w: 150, h: 90,
-    thumb: 'news/chi2026.jpg',
-    title: 'Attended CHI 2026',
-    meta: 'News · April 2026',
-    images: ['news/chi2026.jpg'],
-    body: `<p>Next week I'll be at CHI Barcelona. I'm so excited to experience my first CHI!
-I'll be attending the Craft-based Data Physicalization workshop, bringing a project I've been thinking about for a while: how we can introduce friction into data visualization as a form of resistance to the logics of productivity and efficiency 🐢  <a href="https://osf.io/9qdfp/files/kzxa3">Read more here</a>.</p>
-
-<p>For my PhD, I'm also exploring the backstories of research 💭 — the nonlinear, complex, and emotionally charged processes that often go hidden. I would love to talk with you about how you navigate these messy, behind-the-scenes moments, but also about how these hidden aspects can be generative, and how we might find ways to disseminate them.</p>`
-  },
-
  
   {
   id: 6, cat: 'papers',
@@ -184,27 +170,6 @@ that creative experience as an attempt to explore and share the journey toward a
   <a href="https://dl.designresearchsociety.org/learnxdesign/learnxdesign2025/visualpapers/2/">Link</a></p>`
 },
 
- {
-    id: 10, cat: 'news',
-    label: 'dis-2026.jpg', w: 200, h: 100,
-    thumb: 'news/dis2026.png',
-    title: 'Attended DIS 2026',
-    meta: 'News · April 2026',
-    images: ['news/dis2026.png', 'news/dis2026_2.png'],
-    body: `<p>I am going to DIS Singapore :). This will be my first time at this conference, my first time presenting at a conference, and 
-my first time without any of my lab colleagues. So, as you can imagine, I am very excited but also nervous. Please, if you will be there, let me know :)</p>
-<p>You can find me at the workshop "Embodied Vulnerability in Design Research". This workshop comes at exactly the right time, 
-as I have been wondering in my research what it means to be vulnerable when you show your work — this non-linear, chaotic 
-process in which, at some point, you need to put everything you have done out into the world and get exposed to what you have 
-been thinking about for a long time. I applied with a zine (also part of my research, as one of the formats I explore for disseminating research).</p>
-<p>Then I will be presenting our work in the Museums, Archives, and Civic Engagement session: "Designing Vibes in a Science Museum: 
-From @Science vibes to @ 🤗 vibe". I will present this on behalf of my amazing colleagues, Derya Akbaba, Yin He, Måns Gezelius, 
-and Miriah Meyer.</p> <a href="https://lnkd.in/dmE7ey5S">Link</a>
-<p>Finally, we will be at the Interactive Demo with the Data & Me exhibit, currently on display at Visualiseringscenter C in Norrköping. 
-And also with a Physicalization.</p>
-<p>I am always happy to talk about data visualization, feminist and critical perspectives, and how to navigate the research process :) See you there!
-</p>`
-  },
 
   {
   id: 11, cat: 'papers',
@@ -270,7 +235,7 @@ In this course we will explore how visualizations work to represent data, how th
 */
 const NEWS = [
   {
-    when: 'April 2026',
+    when: 'June 2026',
     text: 'Going to <strong>DIS Singapore</strong>! I\'ll be at the workshop "Embodied Vulnerability in Design Research" with a zine, presenting our pictorial "Designing Vibes in a Science Museum: From @Science to @🤗" in the Museums, Archives, and Civic Engagement session, and showing the Data &amp; Me exhibit at the Interactive Demos. <a href="https://lnkd.in/dmE7ey5S" target="_blank">Read more</a>.'
   },
   {
