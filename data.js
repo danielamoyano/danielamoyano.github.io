@@ -242,4 +242,8 @@ const NEWS = [
     when: 'April 2026',
     text: 'Attending my first <strong>CHI</strong> in Barcelona, at the Craft-based Data Physicalization workshop, with a project on friction in data visualization as resistance to productivity and efficiency 🐢 <a href="https://osf.io/9qdfp/files/kzxa3" target="_blank">Read more</a>.'
   },
+  {
+    when: 'December 2026',
+    text: ''
+  },
 ];
