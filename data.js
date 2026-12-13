@@ -1,19 +1,19 @@
 /*
   ─────────────────────────────────────────
-  ITEMS — edita este archivo para agregar
-  tus proyectos, clases y noticias
+  DATA — edit this file to add projects,
+  teaching, papers and news
   ─────────────────────────────────────────
-  Campos:
-    id:     número único (no repetir)
-    cat:    'projects' | 'teaching' | 'news'
-    label:  nombre del archivo (aparece bajo la imagen)
-    w, h:   tamaño del thumbnail en la galería (px)
-    thumb:  ruta a la imagen thumbnail
-            deja '' si aún no tienes imagen
-    title:  título en la página de detalle
-    meta:   línea de metadatos
-    images: array de rutas para la página de detalle
-    body:   HTML del contenido (párrafos, títulos, links)
+  ITEMS (gallery) fields:
+    id:     unique number (do not repeat)
+    cat:    'projects' | 'teaching' | 'news' | 'papers' | 'artifacts'
+    label:  file name shown under the image
+    w, h:   thumbnail size in the gallery (px)
+    thumb:  path to the thumbnail image
+            leave '' if there is no image yet
+    title:  title on the detail page
+    meta:   metadata line
+    images: array of image paths for the detail page
+    body:   HTML content (paragraphs, headings, links)
   ─────────────────────────────────────────
 */
 const ITEMS = [
@@ -147,8 +147,8 @@ outcomes and calls for plurality in HCI</p>`
   id: 8, cat: 'papers',
   label: 'water.jpg', w: 150, h: 150,
   thumb: 'papers/water.jpg',
-  title: 'Data stories of water: studying the communicative role of data visualizations within long‐form journalismh',
-  meta: 'Article · CG&A 2024',
+  title: 'Data stories of water: studying the communicative role of data visualizations within long‐form journalism',
+  meta: 'Article · Computer Graphics Forum 2024', // TODO: check year
   images: ['papers/water.jpg'],
   body: `<h2>Abstract</h2>
   <p>We present a methodology for making sense of the communicative role of data visualizations in journalistic 
@@ -171,7 +171,7 @@ outcomes and calls for plurality in HCI</p>`
   label: 'manifiesto.jpg', w: 150, h: 150,
   thumb: 'papers/adela_manifiesto.png',
   title: 'Núcleo Adela’s manifesto: Identity as Collective Creation',
-  meta: 'Article · CG&A 2024',
+  meta: 'Visual paper · LearnXDesign 2025',
   images: ['papers/adela_manifiesto.png','papers/manifiesto.png' ],
   body: `<h2>Abstract</h2>
   <p>
@@ -199,7 +199,7 @@ process in which, at some point, you need to put everything you have done out in
 been thinking about for a long time. I applied with a zine (also part of my research, as one of the formats I explore for disseminating research).</p>
 <p>Then I will be presenting our work in the Museums, Archives, and Civic Engagement session: "Designing Vibes in a Science Museum: 
 From @Science vibes to @ 🤗 vibe". I will present this on behalf of my amazing colleagues, Derya Akbaba, Yin He, Måns Gezelius, 
-and Miriah Meyer.</p> <a href="https://lnkd.in/dmE7ey5S">Link</a></p>
+and Miriah Meyer.</p> <a href="https://lnkd.in/dmE7ey5S">Link</a>
 <p>Finally, we will be at the Interactive Demo with the Data & Me exhibit, currently on display at Visualiseringscenter C in Norrköping. 
 And also with a Physicalization.</p>
 <p>I am always happy to talk about data visualization, feminist and critical perspectives, and how to navigate the research process :) See you there!
@@ -231,8 +231,8 @@ By sharing our prompts and code, we aim to help other institutions and countries
   id: 12, cat: 'papers',
   label: 'data_stories_survey.jpg', w: 150, h: 150,
   thumb: 'papers/data_stories_survey.jpg',
-  title: 'Núcleo Adela’s manifesto: Identity as Collective Creation',
-  meta: 'Article · CG&A 2024',
+  title: 'Data stories survey', // TODO: replace with the paper's full title
+  meta: 'Article · Information Visualization', // TODO: add year
   images: ['papers/data_stories_survey.jpg' ],
   body: `<h2>Abstract</h2>
   <p>
@@ -255,5 +255,26 @@ the data stories and thus make them more meaningful and engaging to readers.
     images: ['teaching/advanced_visualization.jpg'],
     body: `<p>Data is a critical aspect of nearly every aspect of our lives. We use data to make decisions about which study program might be best for us, what kinds of jobs might help us reach our goals, and where we might want to affordably live. And as data has seeped into our lives, so too have the visualizations that give us ways to think about, and with, data.
 In this course we will explore how visualizations work to represent data, how they shape our interpretations, and the choices we get to make in designing them. We will learn about the basic building blocks of visualizations, as well as critically examine the subjectivities and politics behind visualization design choices. The course will draw from a broad range of fields, including computer science, humanities, design, and social science in order to give us the framing to purposefully create our own visual stories of data. </p>`
+  },
+];
+
+
+/*
+  ─────────────────────────────────────────
+  NEWS — short text-only news shown in the sidebar
+  ─────────────────────────────────────────
+  Add new items at the TOP (newest first).
+    when: free text shown as the heading ("Fall 2026", "June 2026", ...)
+    text: HTML allowed, e.g. <a href="https://..." target="_blank">link</a>
+  ─────────────────────────────────────────
+*/
+const NEWS = [
+  {
+    when: 'April 2026',
+    text: 'Going to <strong>DIS Singapore</strong>! I\'ll be at the workshop "Embodied Vulnerability in Design Research" with a zine, presenting our pictorial "Designing Vibes in a Science Museum: From @Science to @🤗" in the Museums, Archives, and Civic Engagement session, and showing the Data &amp; Me exhibit at the Interactive Demos. <a href="https://lnkd.in/dmE7ey5S" target="_blank">Read more</a>.'
+  },
+  {
+    when: 'April 2026',
+    text: 'Attending my first <strong>CHI</strong> in Barcelona, at the Craft-based Data Physicalization workshop, with a project on friction in data visualization as resistance to productivity and efficiency 🐢 <a href="https://osf.io/9qdfp/files/kzxa3" target="_blank">Read more</a>.'
   },
 ];
