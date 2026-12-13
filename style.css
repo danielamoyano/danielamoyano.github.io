@@ -341,3 +341,44 @@ html, body {
     grid-template-columns: 1fr;
   }
 }
+/* ── LATEST NEWS ── */
+.latest-news { margin-bottom: 1.5rem; }
+
+.latest-news-heading {
+  color: #111;
+  margin-bottom: 0.5rem;
+}
+
+.latest-news ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.latest-news li.older { display: none; }
+.latest-news ul.show-older li.older { display: block; }
+
+.latest-news-when {
+  display: block;
+  font-style: italic;
+  color: #111;
+  font-size: 0.85em;
+}
+
+.latest-news-text {
+  display: block;
+  color: #555;
+  line-height: 1.45;
+  font-size: 0.85em;
+}
+
+.latest-news-text a,
+.latest-news-toggle {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.latest-news-toggle { font-size: 0.85em; }
