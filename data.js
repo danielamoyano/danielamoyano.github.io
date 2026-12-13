@@ -216,7 +216,7 @@ the data stories and thus make them more meaningful and engaging to readers.
     label: 'advanced_visualization.jpg', w: 110, h: 90,
     thumb: 'teaching/advanced_visualization.jpg',
     title: 'Advanced Visualization Design',
-    meta: 'Teaching · Datagénero',
+    meta: 'Teaching · Linköping University',
     images: ['teaching/advanced_visualization.jpg'],
     body: `<p>Data is a critical aspect of nearly every aspect of our lives. We use data to make decisions about which study program might be best for us, what kinds of jobs might help us reach our goals, and where we might want to affordably live. And as data has seeped into our lives, so too have the visualizations that give us ways to think about, and with, data.
 In this course we will explore how visualizations work to represent data, how they shape our interpretations, and the choices we get to make in designing them. We will learn about the basic building blocks of visualizations, as well as critically examine the subjectivities and politics behind visualization design choices. The course will draw from a broad range of fields, including computer science, humanities, design, and social science in order to give us the framing to purposefully create our own visual stories of data. </p>`
